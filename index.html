@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Aventura de Aniversário</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="game">
+  <canvas id="c" width="320" height="180"></canvas>
+  <div id="title">
+    <div class="sub">Uma aventura para</div>
+    <h1 id="titleName"></h1>
+    <div class="sub2">~ A Grande Caça aos Novelos ~</div>
+    <div id="menu" class="menu"></div>
+  </div>
+  <div id="dialog"><div id="dname"></div><div id="dtext"></div><div id="dmore">▼</div></div>
+  <div id="arenaUI">
+    <div id="bossBar">💊 Lição de Farmácia<div class="hp"><div id="hpFill"></div></div></div>
+    <div id="arenaQ"></div>
+    <div id="arenaMsg"></div>
+    <div class="padLabel" id="pl0"></div>
+    <div class="padLabel" id="pl1"></div>
+    <div class="padLabel" id="pl2"></div>
+    <div id="arenaStamp">FEITO! ⭐</div>
+  </div>
+  <div id="gymUI">
+    <div class="gymPanel">
+      <div id="gymTitle"></div>
+      <div id="gymHow"></div>
+      <div class="gymRow"><div class="gymBar"><div id="gymFill"></div></div><span id="gymCount"></span></div>
+      <div id="gymMeter"><div id="gymPow"></div><div id="gymZone"></div><div id="gymMark"></div></div>
+    </div>
+    <div id="gymStamp">TREINO CONCLUÍDO! 💪</div>
+  </div>
+  <div id="driveUI">
+    <div class="driveTop"><span id="driveHearts"></span><div class="driveTrack"><canvas id="driveMarker" width="24" height="10"></canvas><span class="driveFlag">🏁</span></div></div>
+    <div id="driveMsg"></div>
+    <div id="driveStamp">CHEGOU! 🏁</div>
+  </div>
+  <div id="libUI">
+    <div id="libPanel"><div id="libTitle"></div><div id="libHow"></div></div>
+    <div id="memo"><div id="memoGrid"></div><div id="memoMsg"></div></div>
+    <div id="libStamp">LEITURA EM DIA! 📚</div>
+  </div>
+  <div id="craftUI">
+    <div id="craftTitle"></div>
+    <div id="colorPick"></div>
+    <div id="craftQueue"></div>
+    <div id="craftMsg"></div>
+  </div>
+  <div id="finaleUI">
+    <div id="finTitle"><div class="l1"></div><div class="l2"></div></div>
+    <div id="finCard">
+      <p id="finMsg"></p>
+      <p id="finSign"></p>
+      <button id="finAgain">Jogar de novo ↺</button>
+    </div>
+  </div>
+  <div id="hint">← → andar &nbsp;·&nbsp; Espaço pular</div>
+  <div id="hud" style="display:none"><span class="pill" id="yarnPill"><canvas id="yarnIcon" width="11" height="11"></canvas><span id="yarnCount">0/0</span></span><button class="pill" id="muteBtn">♪ on</button></div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/level.js"></script>
+<script src="js/background.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/skins.js"></script>
+<script src="js/player.js"></script>
+<script src="js/yarn.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/buildings.js"></script>
+<script src="js/dialog.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/homework.js"></script>
+<script src="js/gym.js"></script>
+<script src="js/drive.js"></script>
+<script src="js/library.js"></script>
+<script src="js/craft.js"></script>
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
